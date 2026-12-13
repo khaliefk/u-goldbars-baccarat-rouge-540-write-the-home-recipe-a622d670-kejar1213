@@ -1,8 +1,8 @@
 # Baccarat Rouge 540 - Home Recipe
 
-![Python](https://img.shields.io/badge/python-3.x-blue)
-![License](https://img.shields.io/github/license/khaliefk/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670-kejar1213)
-![Repo](https://img.shields.io/badge/repo-khaliefk%2Fu--goldbars--baccarat--rouge--540--write--the--home--recipe--a622d670--kejar1213-black)
+[![make.fun · u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![rank](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/khaliefk/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670-kejar1213/rank.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
+[![reward](https://make.fun/badge/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670/khaliefk/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670-kejar1213/reward.svg)](https://make.fun/bounty/u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670)
 
 A ≤1000-character home recipe for a Baccarat Rouge 540-style fragrance:
 10 ml concentrate (Ambroxan 2.2, Ethyl Maltol 1.9, Iso E Super 1.8,
